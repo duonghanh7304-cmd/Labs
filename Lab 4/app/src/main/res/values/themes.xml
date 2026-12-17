@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.TipCalculatorApp" parent="Theme.MaterialComponents.Light" />
+</resources>

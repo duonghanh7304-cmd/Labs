@@ -1,0 +1,4 @@
+Đặt file google-services.json của dự án Firebase vào ĐÚNG thư mục này (app/).
+Cách nhanh nhất: Android Studio > Tools > Firebase > Cloud Firestore >
+"Get started with Cloud Firestore" > Connect your app to Firebase.
+Nếu thiếu file này, Gradle sẽ báo lỗi: File google-services.json is missing.

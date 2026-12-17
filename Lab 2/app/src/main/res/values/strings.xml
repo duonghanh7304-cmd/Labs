@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card App</string>
+    <string name="full_name">Jennifer Doe</string>
+    <string name="title">Android Developer Extraordinaire</string>
+    <string name="phone_number">+11 (123) 456 789</string>
+    <string name="share_handle">\@AndroidDev</string>
+    <string name="email_address">jen.doe@android.com</string>
+</resources>

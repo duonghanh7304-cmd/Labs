@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Woof</string>
+    <string name="dog_name_1">Koda</string>
+    <string name="dog_description_1">Eating treats and getting belly rubs</string>
+    <string name="dog_name_2">Lola</string>
+    <string name="dog_description_2">Barking at squirrels and taking naps</string>
+    <string name="dog_name_3">Frankie</string>
+    <string name="dog_description_3">Playing fetch and chewing on bones</string>
+    <string name="dog_name_4">Nox</string>
+    <string name="dog_description_4">Exploring nature and chasing bugs</string>
+    <string name="dog_name_5">Faye</string>
+    <string name="dog_description_5">Digging holes and cuddling with humans</string>
+    <string name="dog_name_6">Bella</string>
+    <string name="dog_description_6">Chasing lasers and lounging in the sun</string>
+    <string name="dog_name_7">Moana</string>
+    <string name="dog_description_7">Catching frisbees and swimming in lakes</string>
+    <string name="dog_name_8">Tzeitel</string>
+    <string name="dog_description_8">Sunbathing and getting petted</string>
+    <string name="dog_name_9">Leroy</string>
+    <string name="dog_description_9">Sleeping in warm spots and playing with toys</string>
+    <string name="years_old">%1$d years old</string>
+    <string name="about">About</string>
+</resources>

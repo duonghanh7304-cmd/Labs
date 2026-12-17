@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hình pizza vẽ bằng vector (thay cho ảnh chụp trong tài liệu) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- viền bánh -->
+    <path android:fillColor="#D9902F" android:pathData="M100,8a92,92 0,1 1,0 184a92,92 0,1 1,0 -184z" />
+    <!-- sốt -->
+    <path android:fillColor="#C8361E" android:pathData="M100,22a78,78 0,1 1,0 156a78,78 0,1 1,0 -156z" />
+    <!-- phô mai -->
+    <path android:fillColor="#F6D27A" android:pathData="M100,28a72,72 0,1 1,0 144a72,72 0,1 1,0 -144z" />
+    <!-- đường cắt -->
+    <path android:strokeColor="#D9902F" android:strokeWidth="3" android:pathData="M100,28L100,172M28,100L172,100M49,49L151,151M151,49L49,151" />
+    <!-- xúc xích -->
+    <path android:fillColor="#B3261E" android:pathData="M78,52a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <path android:fillColor="#B3261E" android:pathData="M132,62a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <path android:fillColor="#B3261E" android:pathData="M60,108a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <path android:fillColor="#B3261E" android:pathData="M118,122a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <path android:fillColor="#B3261E" android:pathData="M100,88a9,9 0,1 1,0 18a9,9 0,1 1,0 -18z" />
+    <!-- ô liu -->
+    <path android:fillColor="#2B2B2B" android:pathData="M110,44a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z" />
+    <path android:fillColor="#2B2B2B" android:pathData="M48,84a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z" />
+    <path android:fillColor="#2B2B2B" android:pathData="M146,104a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z" />
+    <path android:fillColor="#2B2B2B" android:pathData="M90,140a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z" />
+    <!-- lá húng -->
+    <path android:fillColor="#3E8E41" android:pathData="M86,112c8,-10 20,-10 26,-2c-8,8 -18,8 -26,2z" />
+    <path android:fillColor="#3E8E41" android:pathData="M120,90c6,-8 16,-8 22,-2c-7,7 -16,7 -22,2z" />
+</vector>
